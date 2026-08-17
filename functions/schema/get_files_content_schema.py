@@ -1,0 +1,3 @@
+from functions.schema.get_file_content_schema import schema_get_file_content
+
+schema_get_files_content = schema_get_file_content
